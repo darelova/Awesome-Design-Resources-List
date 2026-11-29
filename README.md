@@ -8,6 +8,8 @@ Some sections in this list inevitably overlap because design resources often ser
 
 Links marked with 🤖 are AI resources.
 
+You can chat about the Awesome List in our [Discord channel here](https://discord.gg/6p2ra69tpg) 
+
 ## 🌐 Inspiration & Community (Showcases, Portfolios, Galleries)
 
 - [Navbar Gallery](https://www.navbar.gallery/) - find the best navigation bar examples for your design
@@ -33,6 +35,7 @@ Links marked with 🤖 are AI resources.
 - [Kombai Gallery](https://kombai.com/gallery/web/) - a free, growing library of web and mobile UI inspiration for designers and design engineers to explore, adapt, and remix into real products
 - [Pixlpin](https://pixlpin.com) - free, curated library of real app screens, user flows and design inspiration
 - [The UI Index](https://theuiindex.com/) - free library of real website screens and flows from 1,400 live sites, on desktop and mobile, filterable by screen type, sector, typeface and colour
+- [Refto Explore](https://refto.one/explore) - free, hand-curated gallery of real websites with full-page screenshots, version history, page sections and a DESIGN.md file for each site
 - [Land-book](https://land-book.com/) - hand-picked website design inspiration
 - [BrandGuidelines](https://www.brandguidelines.net/) - handpicked, curated brand guidelines from around the world  
 - [Deck.Gallery](https://www.deck.gallery/) - explore curated, beautifully designed presentation decks, slides, keynotes, and guidelines, all chosen for their exceptional design quality  
@@ -109,6 +112,7 @@ Links marked with 🤖 are AI resources.
 - 🤖 [Refero Styles](https://styles.refero.design/) - a curated DESIGN.md library for AI agents: colors, typography, spacing, components, and design rules from leading product websites
 - 🤖 [Cult UI](https://www.cult-ui.com/) - production-ready AI patterns, full-stack templates, and starters for teams shipping on the Vercel AI SDK
 - [qodesign-free](https://teodoravadani.github.io/qodesign-free/) - free MIT animated React components and the Orbit and Ledger dashboards made with Framer Motion, installable with the shadcn CLI, npm, or as single HTML files
+- [ReUI](https://reui.io/?utm_source=awesome-design-resources&utm_medium=directory&utm_campaign=reui-nov26) - Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
 
 ## 🎨 Colors & Palettes
 
@@ -151,6 +155,7 @@ Links marked with 🤖 are AI resources.
 - [Fonts by Ani Dimitrova](https://anidimitrova.com/) - custom typeface designes by Ani Dimitrova from Bulgaria
 - [About Type](https://abouttype.com/) - an independent type design studio by Krista Radoeva, creating contemporary multilingual typefaces with a focus on Latin and Cyrillic
 - [Fonts In Use](https://fontsinuse.com/) - a public archive of typography indexed by typeface, format, industry, and period
+- [Cursive Generation Font Pairing Assistant](https://cursive-generation.com/font-pairing-assistant) - free script-header and body-font pairing guidance for design projects; paid fonts and workbooks are separate
 
 ## 🖌️ Icons & Illustrations (SVGs, Packs, Tools)
 
@@ -278,6 +283,7 @@ Links marked with 🤖 are AI resources.
 - [FileOnTap HEIC to PNG](https://fileontap.com/heic-to-png/) - free browser-based HEIC to PNG converter, files never uploaded
 - 🤖 [Bot Avatars](https://libraries.dev/bots) - animated avatars for your AI agents 
 - [Pic2Vector](https://pic2vector.com/) - free PNG/JPG/WebP to layered SVG converter that runs locally in the browser (vtracer + WebAssembly), files never uploaded
+- [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
 
 ### Multipurpose AI Chat
 
@@ -439,6 +445,7 @@ Links marked with 🤖 are AI resources.
 - [textlab](https://textlab.javii.tools/) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
 - [animos](https://animos.app/) - motion templates for design showcases
 - [movin.design](https://movin.design/) - animated UI components, animated icons and WebGL shaders, plus an easing editor, a slideshow maker and a credited motion design gallery
+- 🤖 [iArt](https://www.iart.ai/) - create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animations, kinetic typography and explainers
 
 ## 🔍 Research & Accessibility (UX, Usability, A11y)
 
@@ -475,6 +482,7 @@ Links marked with 🤖 are AI resources.
 - 🤖 [Replit](https://replit.com/) - create mobile and web apps, landing pages, and videos in one project with shared design
 - 🤖 [Base44](https://base44.com/) - a vibe coding platform that lets you build apps and websites without the need for any coding experience
 - 🤖 [Figma Make](https://www.figma.com/make/) - turn ideas into reality with AI-powered design tools—generate, iterate, and build faster, all in one creative space
+- 🤖 [Kite](https://kite.new/) - a collaborative design tool where AI agents like Claude, Cursor or Codex draw real, editable frames, text and components through an MCP server, with copy to Figma or HTML/React/Tailwind
 
 ## 🕹️ Design Games & Exercises
 
@@ -494,6 +502,7 @@ Links marked with 🤖 are AI resources.
 
 - [Plerdy UX & Usability Testing](https://chromewebstore.google.com/detail/plerdy-ux-usability-testi/cdbneippcpjnpjenabkgfljgpjmamobg) - UX & Usability Testing Chrome extension to enhance site design with heatmaps, scroll tracking, and screenshots
 - [Accessibility Insights for Web](https://chromewebstore.google.com/detail/accessibility-insights-fo/pbjjkligggfmakdaogkfomddhfmpjeni?hl=en) - Accessibility Insights for Web helps developers quickly find and fix accessibility issues
+- [PixLasso](https://chromewebstore.google.com/detail/plmojdihjlobobaddaacoojdkikdkppb) - save every image on a page, or across open tabs, in one ZIP at the largest size it can find, and convert WebP or AVIF to JPG or PNG locally; free up to 30 images per batch
 
 ## 📈 Data Visualization
 
