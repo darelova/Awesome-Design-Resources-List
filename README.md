@@ -25,7 +25,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [A1 Gallery](https://www.a1.gallery) - hand-curated web design inspiration gallery filterable by technology stack, font, style, colour, creator, type, and category — all combinable
 - [Awwwards](https://www.awwwards.com/) - the Website Awards that recognize and promote the talent and effort of the best developers, designers, and web agencies in the world
 - [Muz.li](https://muz.li/) - a new-tab browser extension that instantly delivers relevant design stories and inspiration to keep you in the loop
-- [Savee](https://savee.it/) - a platform where creatives find inspiration
+- [Savee](https://savee.com/) - a platform where creatives find inspiration
 - [Pinterest](https://www.pinterest.com/) - discover recipes, home ideas, style inspiration, design, and other ideas to try
 - [BentoGrids](https://bentogrids.com/) - a curated collection of bento designs for your inspiration
 - [Mobbin](https://mobbin.com/discover/apps/ios) - the world’s largest mobile and web design library
@@ -45,7 +45,6 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Appshots design](https://appshots.design/) - inspiring real-world UX designs
 - [Websitevice](https://websitevice.com/) - website examples for inspiration
 - [SaaS Landing Page](https://saaslandingpage.com/) - landing page examples created by top-class SaaS companies
-- [UI Sources](https://uisources.com/screenshots) - browse recordings of end-to-end user journeys from the top grossing apps
 - [Crypto Design Club](https://cryptodesign.club/) - a database of best-in-class handpicked crypto designs
 - [Sneak Peek](https://sneakpeek.design/) - see how top design teams design
 - [Pushkeen](https://pushkeen.ai/) - the world's largest push notifications library
@@ -59,7 +58,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Directory of Boring Websites](https://www.boringwebsites.info/) - simple online business ideas that succeed without hype or venture capital
 - [Design Spells](https://designspells.com/) - discover micro-interactions, easter eggs, and other seemingly extra design details that infuse life, personality, and fun back into the web
 - [Swissted](https://www.swissted.com/) - an ongoing design project and shop by Mike Joyce that reimagines vintage punk and indie rock concert flyers as Swiss Modernist typographic posters
-- [Viewport UI](https://viewport-ui.design/) - UI curated experiences for you inspiration
+- [Viewport UI](https://viewportui.com/) - UI curated experiences for you inspiration
 - [Same Energy](https://same.energy/) - a visual search engine. You can use it to find beautiful art, photography, decoration ideas, or anything else
 - [SEESAW Design Inspiration](https://www.seesaw.website/) - a hand-picked collection of the best websites on the internet, updated daily
 - [Visual Journal](https://visualjournal.it/) - a curated showcase of exceptional branding and graphic design from around the world, personally researched and selected by designer Alessandro Scarpellini
@@ -79,7 +78,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 - [Fountn](https://fountn.design/) - a collection of design resources, curated by designers
 - [The Product Design Resources Library](https://www.adhamdannaway.com/design-resources) - a huge collection of design resources for UX and product designers by Adham Dannaway
-- [Toolfolio](https://toolfolio.io/) -  helps you find the best tools for productivity, creativity, and design
+- [Toolfolio](https://toolfolio.com/) -  helps you find the best tools for productivity, creativity, and design
 - [Awesome Design](https://github.com/gztchan/awesome-design) - curated design resources from all over the world
 - [Tools.Design](https://www.toools.design/) - a growing archive of 1,500+ design resources, frequently updated for the community
 - [Resource.fyi](https://resource.fyi/) - products, Resources, and Tools handpicked for developers, designers, marketers, tech enthusiasts, and professionals
@@ -90,7 +89,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [shadcn/ui](https://ui.shadcn.com/) - beautifully designed components that you can copy and paste into your apps
 - [Radix UI](https://www.radix-ui.com/) - an open-source component library optimized for fast development, easy maintenance, and accessibility
 - [Material Design/Components](https://m3.material.io/components) - Google's interactive building blocks for creating a user interface
-- [Fluent UI/Components](https://react.fluentui.dev/?path=/docs/concepts-introduction--docs) - Microsoft's component library (react)
+- [Fluent UI/Components](https://storybooks.fluentui.dev/react/?path=/docs/concepts-introduction--docs) - Microsoft's component library (react)
 - [Nuxt UI](https://ui.nuxt.com) - a UI library for building modern web apps, powered by Vue.js and Tailwind CSS, designed for simplicity and flexibility
 - [Untitled UI](https://www.untitledui.com/) - the largest UI kit and design system for Figma
 - [Preline UI](https://preline.co/) - an open-source Tailwind CSS components library
@@ -162,7 +161,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [unDraw](https://undraw.co/illustrations) - free open-source SVG illustrations
 - [DrawKit](https://www.drawkit.com/) - hand-drawn 2D & 3D illustrations, icons and animations
 - [ManyPixels](https://www.manypixels.co/gallery) - a royalty-free illustrations gallery
-- [Shapes](https://shapes.framer.website/) - SVG shapes that you can easily copy and paste into your designs
+- [Shapes](https://www.shapes.gallery/) - SVG shapes that you can easily copy and paste into your designs
 - [Absurd Design](https://absurd.design/) - free Surrealist Illustrations
 - [Spectrum](https://spectrums.framer.website/) - free vector shapes
 - [Illustration.lol](https://www.illustration.lol/) - a curated collection of editorial illustrations and images from illustrators around the world  
@@ -173,7 +172,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 ### Icon sets
 
 - [Remix Icon](https://remixicon.com/) - open-source neutral-style system symbols elaborately crafted for designers and developers
-- [pqoqubbw/icons](https://icons.pqoqubbw.dev/) - beautifully crafted _animated_ icons
+- [pqoqubbw/icons](https://lucide-animated.com/) - beautifully crafted _animated_ icons
 - [Font Awesome](https://fontawesome.com/search) - Font Awesome is a font and icon toolkit based on CSS and Less
 - [3dicons](https://3dicons.co/) - open-source & free premium 3D icons
 - [Streamline](https://www.streamlinehq.com/) - free PNG & SVG icons
@@ -215,7 +214,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [FOCA](https://focastock.com/) - free stock photos for commercial use; design and create for free with FOCA Canvas  
 - [Life of Pix](https://www.lifeofpix.com/) - free high resolution photography
 - [RD Tool](https://www.karlsims.com/rdtool.html) - web application to experiment with reaction-diffusion simulations
-- 🤖 [Lummi](https://www.lummi.ai/s/photos/guitar) - a collection of unique, royalty-free AI stock photos, illustrations, and 3D
+- 🤖 [Lummi](https://www.lummi.ai/) - a collection of unique, royalty-free AI stock photos, illustrations, and 3D
 - 🤖 [Background Supply](https://www.background.supply/) - AI-generated backgrounds for your next design project
 - 🤖 [Grainient](https://grainient.supply/) - offers 1000+ awesome gradients, noisy textured, and AI-generated backgrounds
 - 🤖 [Neurascapes](https://www.neurascapes.com/) - AI images made for creators. Curated collections with prompts included
@@ -234,11 +233,11 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [LS Graphics](https://www.ls.graphics/) - a vast collection of free and premium mockups for Photoshop and Figma  
 - [Mockup Hunt](https://mockuphunt.co/) - a huge collection of the best free mockups hand-curated from the most trusted mockup websites  
 - [Unblast](https://unblast.com/) - fine and free design resources made by the world's best designers  
-- [Flyerwrk](https://www.flyerwrk.com/en-com/collections/freebies) - mockup freebies collection  
+- [Flyerwrk](https://www.flyerwrk.com/freebies) - mockup freebies collection  
 - [Mockup Cloud](https://www.mockupcloud.com/) - premium & free mockup templates  
 - [Akoya](https://akoyamockups.com/) - photorealistic mockups
 - [Maneken](https://maneken.app/) - the browser powered mockup editor
-- [textlab](https://textlab.javii.tools/) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
+- [textlab](https://javii.tools/textlab) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
 
 ## 🛠️ Production Tools (Gradients, Shadows, Converters, GenAI)
 
@@ -254,7 +253,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Krea](https://www.krea.ai/) - generate, edit, and enhance images and videos using powerful AI for free
 - 🤖 [Glorify](https://glorify.com/) - easily create marketing visuals that turn browsers into buyers
 - 🤖 [Mokker](https://mokker.ai/) - AI background for product photos
-- 🤖 [Gemini 2.5 Flash Image (Nano Banana)](https://aistudio.google.com/models/gemini-2-5-flash-image) - unlock multimodal creativity for the next generation of visual apps
+- 🤖 [Gemini 2.5 Flash Image (Nano Banana)](https://aistudio.google.com/models/nano-banana) - unlock multimodal creativity for the next generation of visual apps
 - 🤖 [Logo Diffusion](https://logodiffusion.com/) - create custom logos in seconds with Logo Diffusion's AI Logo Maker
 - 🤖 [Flair.ai](https://flair.ai/) - AI tool for creating product content, including on-model photography, ad generation, and video creation
 - [ISF](https://editor.isf.video/) - create interactive shaders to use on desktop, mobile, and in the browser
@@ -271,7 +270,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Midjourney](https://www.midjourney.com/home) - AI image generation
 - 🤖 [Stable Diffusion](https://stability.ai/stable-image) - AI image generation
 - 🤖 [Adobe Firefly](https://www.adobe.com/products/firefly.html) - AI image generation
-- 🤖 [Runway ML](https://runwayml.com/) - a platform to create AI-generated images and videos
+- 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
 
@@ -279,9 +278,9 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 - 🤖 [ChatGPT](https://openai.com/index/chatgpt/) - developed by OpenAI, ChatGPT is renowned for its human-like conversational abilities and is widely used for various applications, including drafting emails, writing code, and answering questions
 - 🤖 [Google Gemini](https://gemini.google.com/app) - formerly known as Google Bard, Gemini is Google's AI chatbot that leverages the company's extensive search capabilities to provide accurate and up-to-date information
-- 🤖 [Copilot](https://copilot.microsoft.com/) - Microsoft's Copilot integrates seamlessly with Office applications, assisting users by generating content, summarizing information, and enhancing productivity
+- 🤖 [Copilot](https://copilot.com/) - Microsoft's Copilot integrates seamlessly with Office applications, assisting users by generating content, summarizing information, and enhancing productivity
 - 🤖 [Grok](https://x.ai/grok) - an AI chatbot developed by xAI, a company founded by Elon Musk, Grok is integrated into X (formerly Twitter) and is known for its real-time data access and a personality described as rebellious and sarcastic
-- 🤖 [Claude](https://claude.ai/login) - created by Anthropic, Claude is designed with a focus on AI safety and reliability, offering users a trustworthy conversational experience
+- 🤖 [Claude](https://claude.ai/) - created by Anthropic, Claude is designed with a focus on AI safety and reliability, offering users a trustworthy conversational experience
 
 ### ✨ AI Built Products
 
@@ -304,7 +303,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [IBM Design Language](https://www.ibm.com/design/language/)
 - [Apple - Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 - [Spotify Design & Branding Guidelines](https://developer.spotify.com/documentation/design)
-- [Instagram Brand Identity](https://about.instagram.com/brand)
+- [Instagram Brand Identity](https://www.meta.com/brand/resources/instagram/instagram-brand/)
 - [Wise Design Identity](https://wise.design/)
 - [eBay Playbook](https://playbook.ebay.com/)
 - [The Design System Guide](https://thedesignsystem.guide/) - all the essential resources for setting up the design system
@@ -313,7 +312,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Vercel Geist Design System](https://vercel.com/geist/introduction)
 - [LINE Design System](https://designsystem.line.me/)
 - [Atlassian Design System](https://atlassian.design/)
-- [Shopify Polaris](https://polaris-react.shopify.com/)
+- [Shopify Polaris](https://shopify.dev/docs/api/polaris)
 - [Microsoft Fluent 2](https://fluent2.microsoft.design/)
 
 ## 📚 Learning (Courses, Articles, Books, Case Studies)
@@ -321,7 +320,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [28 Best Free Fonts for Modern UI Design in 2025 (+ Typography Best Practices)](https://www.untitledui.com/blog/best-free-fonts) - article
 - [Font trends for 2025 that creatives should keep in mind](https://www.lummi.ai/blog/font-trends)
 - [Visual Design in UX: Study Guide](https://www.nngroup.com/articles/visual-design-in-ux-study-guide/) - article
-- [Interaction Design Foundation: The Encyclopedia of Human-Computer Interaction, 2nd Ed.](https://www.interaction-design.org/literature) - article
+- [Interaction Design Foundation: The Encyclopedia of Human-Computer Interaction, 2nd Ed.](https://ixdf.org/literature) - article
 - [Practical UX skills and tools](https://uxtools.co/) - practical lessons, resources, and news in just 5 minutes a week
 - [Laws of UX](https://lawsofux.com/) - a collection of best practices that designers can consider when building user interfaces
 - [Design Principles](https://principles.design/) - аn open source collection of Design Principles and methods
@@ -334,7 +333,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Humane by Design](https://humanebydesign.com/) - guidance for designing humane digital products and services focused on digital well-being
 - [Design Token Naming Guide](https://www.namedesigntokens.guide/) - learn how to name design tokens the right way
 - [39 Principles for Designing Human–AI Interaction](https://syntaxstream.substack.com/p/42-principles-for-designing-humanai) - an applied framework for designing AI interfaces that support appropriate reliance, user control, transparency, and responsible autonomy
-- [Pepsi Global Redesign](https://design.pepsico.com/case-studies/pepsi-global-redesign)
+- [Pepsi Global Redesign](https://www.pepsico.com/innovation/design)
 - [Untools](https://untools.co/) - thinking tools and frameworks to help you solve problems, make decisions, and understand systems
 - [Checklist Design](https://www.checklist.design/) - a collection of the best design practices
 
@@ -396,13 +395,13 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [UX Collective](https://uxdesign.cc/) - a design publication sharing thoughtful insights on UX, product, and visual design
 - [The Creative Edge](https://99designs.com/blog/) - 99designs' blog offers design inspiration, tutorials, and resources for designers and entrepreneurs
 - [Creative Boom](https://www.creativeboom.com/) - delivers news, inspiration, and insights to empower the global creative community
-- [Made By James](https://themadebyjames.com/the-blog/) - design tips by James Martin
+- [Made By James](https://themadebyjames.com/blog/) - design tips by James Martin
 - [The DESK Magazine](https://vanschneider.com/blog/) - the design blog of Tobias von Schneider
 - [Smashing Magazine](https://www.smashingmagazine.com/the-smashing-newsletter/) - useful tips and techniques on front-end and UX
 - [Dense Discovery](https://www.densediscovery.com/) - offers a curated selection of links across design, technology, art, urbanism, and sustainability
 - [NN/g Newsletter](https://www.nngroup.com/articles/subscribe/) - the latest articles about usability, design, and UX research from the Nielsen Norman Group
 - [HeyDesigner](https://heydesigner.com/) - the go-to newsletter for product people, UXers, PMs, and design engineers
-- [Interaction Design Foundation](https://www.interaction-design.org/newsletter) - stay updated with high-quality educational material every week
+- [Interaction Design Foundation](https://ixdf.org/get-1-powerful-email-each-week) - stay updated with high-quality educational material every week
 - [Karl Sims](https://www.karlsims.com/) - awesome resources for web applications, computer animations, technical papers, and more
 - 🤖 [AI Goodies](https://aigoodies.beehiiv.com/) - newsletter on AI, UX, design resources, and trends
 - [abdz](https://abduzeedo.com/) - a collective of individual writers sharing articles about design, photography, and UX, as well as tutorials for Photoshop and other tools  
@@ -415,7 +414,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Abstract 3d vol.2](https://abstract-vol2.wannathis.one/) - playful set of different shapes to enhance your design projects
 - [Jitter](https://jitter.video/) - a tool to create professional animated content - on-brand animated UIs, videos, social media posts, websites, apps, logos, and more
 - [unicorn.studio](https://www.unicorn.studio/) - elevate your web designs with enchanting WebGL effects, motion, and interactivity — with no code  
-- [Paper](https://liquid.paper.design/) - see your logo in liquid
+- [Paper](https://app.paper.design/playground/liquid-metal) - see your logo in liquid
 - [GSAP](https://gsap.com/) - JavaScript animation library
 - [three.js](https://threejs.org/) - cross-browser JavaScript library and application programming interface (API) used to create and display animated 3D computer graphics in a web browser using WebGL
 - [Spline](https://spline.design/) - a free 3D design software with real-time collaboration to create web interactive experiences in the browser
@@ -441,10 +440,9 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [PeachWeb](https://peachweb.io/) - a simple no-code website builder focused on fast, easy site creation and publishing
 - [Frameplugins](https://frameplugins.com/) - best Framer plugins to supercharge your website
 - 🤖 [Flowmapp](https://www.flowmapp.com/) - a visual platform for planning UX and pitching web design
-- 🤖 [Musho](https://musho.ai/) - turns your prompts into nearly complete, dev-ready websites with simple layouts
 - 🤖 [Figr](https://figr.design/) - first AI for deep product thinking to go from research to Interface designs
-- 🤖 [Relume](https://www.relume.io/) - websites designed and built faster with AI
-- 🤖 [Visily AI](https://www.visily.ai/) - wireframe tool that swiftly transforms screenshots, templates, or text prompts into editable wireframes and prototypes, powered by AI
+- 🤖 [Relume](https://www.relume.ai/) - websites designed and built faster with AI
+- 🤖 [Visily AI](https://app.visily.ai/) - wireframe tool that swiftly transforms screenshots, templates, or text prompts into editable wireframes and prototypes, powered by AI
 - 🤖 [Readdy AI](https://readdy.ai/) - turns your product requirements into beautiful, professional designs in minutes
 - 🤖 [Wegic](https://wegic.ai/) - create custom websites in seconds
 - 🤖 [SiteForge](https://siteforge.io/) - AI Wireframe Generator
