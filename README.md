@@ -425,6 +425,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Suno](https://suno.com/home) - building a future where anyone can make great music
 - [movin.design](https://movin.design/) - animated UI components, animated icons and WebGL shaders, plus an easing editor, a slideshow maker and a credited motion design gallery
 - 🤖 [iArt](https://www.iart.ai/) - create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animations, kinetic typography and explainers
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes including spectrum bars, radial rings, Spotify Canvas, lyric videos, and sound wave art, exporting MP4, WebM, PNG, and SVG with zero file uploads
 
 ## 🔍 Research & Accessibility (UX, Usability, A11y)
 
