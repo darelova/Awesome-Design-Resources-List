@@ -247,6 +247,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Content Core](https://contentcore.xyz/) - render unlimited images and videos in your browser on any compatible device
 - 🤖 [Vizcom](https://www.vizcom.com/) - a new way to design for the real world
 - 🤖 [Remove.bg](https://www.remove.bg/) - instantly removes image backgrounds with AI, perfect for creating transparent images
+- 🤖 [MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/) - free AI background remover that runs entirely in your browser — your photo is never uploaded to a server
 - 🤖 [Topaz](https://www.topazlabs.com/topaz-photo) - sharpen, denoise, and upscale your images
 - 🤖 [Vectorizer AI](https://vectorizer.ai/) - trace pixels to vectors in full color  
 - 🤖 [Captions](https://www.captions.ai/) - creates videos from captions with AI
