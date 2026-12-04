@@ -124,6 +124,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [AI colors](https://www.bairesdev.com/tools/ai-colors) - create cool and unique color palettes with an AI-powered color palette generator
 - 🤖 [Palette Maker](https://palettemaker.com/) - create unique color schemes with AI and see them come to life in real design examples
 - [Storied Colors](https://storiedcolors.com/) - named colors with documented histories
+- [Abstract Herbs Palettes](https://abstractherbs.com/palettes/) - 1,900 free color palettes read from hand-drawn character art, with HEX/RGB/CMYK codes and swatch downloads
 - [Tailwind CSS Color Generator | UI Colors](https://uicolors.app/generate) - generate, edit, save, and share Tailwind CSS color shades based on a given hex code or HSL color
 
 ## 🔠 Typography (Fonts, Pairing, Generators)
