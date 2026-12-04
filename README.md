@@ -182,6 +182,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Feather](https://feathericons.com/) - simply beautiful open-source icons
 - [Material Symbols](https://fonts.google.com/icons) - Google's Material Design icons pack
 - [Weather Icons](https://erikflowers.github.io/weather-icons/) - icon font and CSS with 222 weather-themed icons, ready to be dropped right into Bootstrap, or any project that needs high-quality weather, maritime, and meteorological-based icons
+- [Icondusk](https://icondusk.com) - Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.
 - [Icones](https://icones.js.org) - a powerful icon explorer with over 100,000 icons from various libraries, supporting on-demand import and easy customization  
 - [Iconmonstr](https://iconmonstr.com/) - free simple icons collection  
 - [Iconoir](https://iconoir.com/) - a high-quality selection of free icons  
