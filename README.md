@@ -425,6 +425,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Suno](https://suno.com/home) - building a future where anyone can make great music
 - [movin.design](https://movin.design/) - animated UI components, animated icons and WebGL shaders, plus an easing editor, a slideshow maker and a credited motion design gallery
 - 🤖 [iArt](https://www.iart.ai/) - create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animations, kinetic typography and explainers
+- 🤖 [Modelfy 3D](https://modelfy.art/) - turn a single image or text prompt into textured 3D models with GLB, OBJ, STL, and USDZ exports for 3D printing and game assets
 
 ## 🔍 Research & Accessibility (UX, Usability, A11y)
 
