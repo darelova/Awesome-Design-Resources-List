@@ -125,6 +125,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Palette Maker](https://palettemaker.com/) - create unique color schemes with AI and see them come to life in real design examples
 - [Storied Colors](https://storiedcolors.com/) - named colors with documented histories
 - [Tailwind CSS Color Generator | UI Colors](https://uicolors.app/generate) - generate, edit, save, and share Tailwind CSS color shades based on a given hex code or HSL color
+- [DMC Color Chart](https://photopatternmaker.com/dmc-color-chart/) - match a hex, RGB value or a spot on your photo to the closest of 489 DMC embroidery floss colors, free with no sign-up
 
 ## 🔠 Typography (Fonts, Pairing, Generators)
 
