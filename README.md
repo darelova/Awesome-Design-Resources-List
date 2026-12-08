@@ -238,6 +238,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Akoya](https://akoyamockups.com/) - photorealistic mockups
 - [Maneken](https://maneken.app/) - the browser powered mockup editor
 - [textlab](https://javii.tools/textlab) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
+- - [File For Freelance](https://freedl.pages.dev) - free downloads of design elements, templates, source code and freeware
 
 ## 🛠️ Production Tools (Gradients, Shadows, Converters, GenAI)
 
