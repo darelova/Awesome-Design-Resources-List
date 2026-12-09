@@ -288,7 +288,6 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Mint Modeler](https://mint.gg/) - generate and revise static 3D models (GLB) from text or reference images, plus a free no-login CC0 3D model library and browser GLB viewerrns for 150+ brands
 - 🤖 [FrameSprite](https://www.framesprite.com/) - generate transparent animated 2D game sprite sheets from a single character image
 
-
 ## 🧩 Design Systems & Frameworks
 
 - [Material Design](https://m3.material.io/) - Google's open-source design system, provides comprehensive guidelines, styles, & components to create user-friendly interfaces
