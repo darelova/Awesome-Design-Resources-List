@@ -238,6 +238,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Akoya](https://akoyamockups.com/) - photorealistic mockups
 - [Maneken](https://maneken.app/) - the browser powered mockup editor
 - [textlab](https://javii.tools/textlab) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
+- [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - free browser-based mockup editor for reviewing ad copy, a link headline and creative before publishing
 
 ## 🛠️ Production Tools (Gradients, Shadows, Converters, GenAI)
 
