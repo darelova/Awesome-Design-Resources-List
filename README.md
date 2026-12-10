@@ -273,6 +273,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- 🤖 [TrueDraft CAD](https://www.truedraftcad.com/) - open-source browser 2D/3D floor plan CAD studio that traces sketches or PDFs into editable walls and exports AutoCAD DXF, blueprint PDF, and 3D-print STL files
 
 ### Multipurpose AI Chat
 
