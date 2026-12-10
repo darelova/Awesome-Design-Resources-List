@@ -128,6 +128,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 ## 🔠 Typography (Fonts, Pairing, Generators)
 
+- [Tatany](https://tatany.app/ai-tattoo-generator) - Browser-based AI tattoo design studio, photo-to-stencil converter, and virtual placement preview.
 - [Typescale](https://typescale.com/) - a simple tool that allows you to preview and adjust typography scales with different fonts and ratios  
 - [Typespiration](https://typespiration.com/) - a complete guide to matching typefaces, styling techniques, improving readability, and more
 - [Google Fonts](https://fonts.google.com/) - free to use fonts repository by google
