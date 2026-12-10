@@ -19,6 +19,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Dark Mode Design](https://www.darkmodedesign.com/) - a showcase of beautifully designed and inspiring dark-mode websites
 - [Dark Design](https://www.dark.design/) - handpicked dark-mode designs
 - [Rebrand](https://www.rebrand.gallery/) - explore the best new design systems, visual identity introductions, and rebrand videos
+- [Launch Gallery](https://launchgallery.video/) - the best startup launch videos, hand-picked in one place: 600+ launch films from tech companies, filterable by tag
 - [Bestfolios](https://www.bestfolios.com/portfolios) - the largest collection of the best portfolio websites from top designers in the industry
 - [Dribbble](https://dribbble.com/) - a place to gain inspiration, feedback, community, and jobs
 - [Behance](https://www.behance.net/) - the world's largest creative network to showcase work, find inspiration, and get hired
