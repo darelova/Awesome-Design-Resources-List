@@ -152,6 +152,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [SPACE TYPE GENERATOR](https://spacetypegenerator.com/) - an open source tool that allows users to create their own kinetic type experiments
 - [How type influences readability](https://fonts.google.com/knowledge/readability_and_accessibility/how_type_influences_readability) - article
 - [Cursive Generation Font Pairing Assistant](https://cursive-generation.com/font-pairing-assistant) - free script-header and body-font pairing guidance for design projects; paid fonts and workbooks are separate
+- [WarpImage Text Warper](https://warpimage.com/text-warper) - browser-based text warping tool with 17 shapes (arc, arch, wave, perspective) and 1,900+ Google Fonts; free transparent PNG and CSS/SVG textPath export, paid Plus tier for cut-ready vector SVG
 
 ## 🖌️ Icons & Illustrations (SVGs, Packs, Tools)
 
