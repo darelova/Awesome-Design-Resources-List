@@ -298,6 +298,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Elastic UI](https://eui.elastic.co/#/) - design library in use at Elastic to build internal products that need to share our aesthetics
 - [Atomize Design System](https://atomizedesign.com/) - pixel-perfect UI components and multi-brand theme support
 - [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) - a collection of awesome design systems
+- [Everyone's Design](https://everyonesdesign.pages.dev/) - reference of 76 brand design systems with design tokens, CSS variables, Figma variables and Tailwind presets
 
 ### References and learning resources
 
