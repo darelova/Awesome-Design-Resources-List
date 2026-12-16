@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- 🤖 [LookPose AI](https://lookposeai.com/) - virtual try-on workspace for fashion lookbooks and product photos, with pose, garment and model reference slots and a Chrome side panel for try-on on shopping pages
 
 ### Multipurpose AI Chat
 
