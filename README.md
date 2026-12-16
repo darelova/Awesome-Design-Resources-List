@@ -249,6 +249,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Vizcom](https://www.vizcom.com/) - a new way to design for the real world
 - 🤖 [Remove.bg](https://www.remove.bg/) - instantly removes image backgrounds with AI, perfect for creating transparent images
 - 🤖 [Topaz](https://www.topazlabs.com/topaz-photo) - sharpen, denoise, and upscale your images
+- 🤖 [JPGtoPSD](https://jpgtopsd.com/) - split flat JPG, PNG, or WebP images into editable layers and export a layered PSD
 - 🤖 [Vectorizer AI](https://vectorizer.ai/) - trace pixels to vectors in full color  
 - 🤖 [Captions](https://www.captions.ai/) - creates videos from captions with AI
 - 🤖 [Krea](https://www.krea.ai/) - generate, edit, and enhance images and videos using powerful AI for free
