@@ -427,6 +427,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Suno](https://suno.com/home) - building a future where anyone can make great music
 - [movin.design](https://movin.design/) - animated UI components, animated icons and WebGL shaders, plus an easing editor, a slideshow maker and a credited motion design gallery
 - 🤖 [iArt](https://www.iart.ai/) - create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animations, kinetic typography and explainers
+- [PixelFx Studio](https://pixelfx.io/) - free browser workbench for 244 MIT pixel art VFX sprite sheets (based on Patch's open-source pixelfx), 274 CC0 retro game WAV sound effects, and 108 MIT WebGL2 & PBR shaders with seamless PNG texture baking
 
 ## 🔍 Research & Accessibility (UX, Usability, A11y)
 
