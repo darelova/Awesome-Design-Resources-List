@@ -433,6 +433,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Best Practices for Cognitive Accessibility in Web Design](https://www.a11y-collective.com/blog/cognitive-accessibility/) - article
 - [Microsoft Inclusive Design](https://inclusive.microsoft.design/) - methodology, born out of digital environments, that enables and draws on the full range of human diversity
 - [Nielsen Norman Group Articles & Videos](https://www.nngroup.com/articles/) - provides research-based insights on user experience, interaction design, and usability
+- [SpokesX Video Caption & Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - free, no-signup browser tool for validating HTML5 WebVTT/SRT subtitle readability (CPL/CPS) and 9:16 mobile UI overlay safe zones
 
 ## 📐 Wireframing, No-Code & AI Web Tools
 
