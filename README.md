@@ -469,7 +469,8 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [UX Design Challenges](https://www.uxtools.co/challenges) - a set of real-world challenges to practice crucial UX design skills
 - [Monowi: Product Design Exercises 1.1](https://monowi.notion.site/Monowi-Product-Design-Exercises-1-1-99c913d7ec554164be0bbc785bccda97) - exercises for product designers
 - [Sprint Cards](https://sprint.cards/) - design challenges focused on UX thinking
-- [Good Brief](https://goodbrief.io/) - randomly generate smart design briefs to practice your design skills, get content for your portfolio, and gain experience working off a real design brief
+- [Good Brief](https://goodbrief.io/) - randomly generate smart design briefs to practice your design skills, get content for your portfolio, and gain experience working off a real design brief- [Play Color by Number](https://playcolorbynumber.com/) - free browser-local dual-engine (Pixel & Smooth Vector) color-by-number game, OKLab photo-to-paint converter, 3D Perler bead pattern maker, and printable A4/Letter PDF studio (zero uploads, zero signup)
+
 
 ## 🎧 Podcasts
 
