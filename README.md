@@ -83,6 +83,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Awesome Design](https://github.com/gztchan/awesome-design) - curated design resources from all over the world
 - [Tools.Design](https://www.toools.design/) - a growing archive of 1,500+ design resources, frequently updated for the community
 - [Resource.fyi](https://resource.fyi/) - products, Resources, and Tools handpicked for developers, designers, marketers, tech enthusiasts, and professionals
+- [Inspirary](https://www.inspirary.xyz/) - a free, open source directory of hand-picked design galleries, component libraries, fonts and icons
 
 ## 📐 UI Kits & Component Libraries
 
