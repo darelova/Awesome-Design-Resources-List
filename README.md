@@ -272,6 +272,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Stable Diffusion](https://stability.ai/stable-image) - AI image generation
 - 🤖 [Adobe Firefly](https://www.adobe.com/products/firefly.html) - AI image generation
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
+- 🤖 [Magic Hour](https://magichour.ai/) - browser-based AI video, image, and audio creation and editing platform for creators and teams
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
 
