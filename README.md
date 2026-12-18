@@ -107,6 +107,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [The Component Gallery](https://component.gallery/components/) - an up-to-date repository of interface components based on examples from the world of design systems
 - [UI Components Handbook](https://www.uiguideline.com/components) - compiled all the wisdom and best practices from the top 20 Design Systems and UI libraries in one place. We will continue to add more components week after week
 - [ReUI](https://reui.io/?utm_source=awesome-design-resources&utm_medium=directory&utm_campaign=reui-nov26) - Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
+- [Gelatin UI](https://gelatinui.com/) - Preview interactive React components and dashboard blocks, then install individual items through shadcn. Includes free and Pro items.
 
 ## 🎨 Colors & Palettes
 
