@@ -169,6 +169,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [DiceBear Avatars](https://dicebear.com/) - a free avatar library offering customizable, SVG-based avatar styles
 - [Boring Avatars](https://boringavatars.com/) - an open-source React library that generates custom, SVG-based user avatars
 - [MageCDN](https://magecdn.com/tools/svg-loaders) - free 100+ open source SVG spinners
+- 🤖 [TextSVG AI](https://textsvgai.com/) - generate editable SVGs from a text prompt or convert PNG/JPG to SVG, plus free in-browser SVG tools (editor, optimizer, color changer, converters) and CC0 cut files, no sign-up
 
 ### Icon sets
 
