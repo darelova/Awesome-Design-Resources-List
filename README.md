@@ -161,6 +161,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [SVG Doodles](https://svgdoodles.com/) - a free collection of different editable SVGs to spice up your online and offline designs
 - [unDraw](https://undraw.co/illustrations) - free open-source SVG illustrations
 - [DrawKit](https://www.drawkit.com/) - hand-drawn 2D & 3D illustrations, icons and animations
+- [PencilTale](https://penciltale.in/) - free hand-drawn colored-pencil illustrations for websites, recolorable to brand colors, no attribution
 - [ManyPixels](https://www.manypixels.co/gallery) - a royalty-free illustrations gallery
 - [Shapes](https://www.shapes.gallery/) - SVG shapes that you can easily copy and paste into your designs
 - [Absurd Design](https://absurd.design/) - free Surrealist Illustrations
