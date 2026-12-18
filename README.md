@@ -244,6 +244,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 - [TinyPNG](https://tinypng.com/) - the online compressor empowers you to optimize your images easily
 - [BulkPicTools](https://bulkpictools.com) - free browser-based tool to batch compress, resize, convert, crop, and watermark 1,000+ images at once — all processed locally with no account required
+- [SnapShrink](https://snapshrink-tools.pages.dev) - free browser-only image tools to compress, convert, resize, crop, watermark and export 300 DPI passport and visa photos; every file is processed locally in the browser with no upload or account
 - [Pacdora](https://www.pacdora.com/) - an online packaging design tool that integrates editing, 3D preview, rendering
 - [Content Core](https://contentcore.xyz/) - render unlimited images and videos in your browser on any compatible device
 - 🤖 [Vizcom](https://www.vizcom.com/) - a new way to design for the real world
