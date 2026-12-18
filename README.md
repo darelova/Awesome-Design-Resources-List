@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- 🤖 [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account gives 3 photos a day without a watermark.
 
 ### Multipurpose AI Chat
 
