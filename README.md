@@ -243,6 +243,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 ## 🛠️ Production Tools (Gradients, Shadows, Converters, GenAI)
 
 - [TinyPNG](https://tinypng.com/) - the online compressor empowers you to optimize your images easily
+- [DrawMini](https://drawmini.com) - free Paint 11 style drawing app in the browser, no account, no AI, saves locally
 - [BulkPicTools](https://bulkpictools.com) - free browser-based tool to batch compress, resize, convert, crop, and watermark 1,000+ images at once — all processed locally with no account required
 - [Pacdora](https://www.pacdora.com/) - an online packaging design tool that integrates editing, 3D preview, rendering
 - [Content Core](https://contentcore.xyz/) - render unlimited images and videos in your browser on any compatible device
