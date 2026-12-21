@@ -239,6 +239,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Akoya](https://akoyamockups.com/) - photorealistic mockups
 - [Maneken](https://maneken.app/) - the browser powered mockup editor
 - [textlab](https://javii.tools/textlab) - mockup generator - type anything and instantly see it as iMessage, WhatsApp, Notes, Wikipedia, Instagram, TikTok, YouTube, and more
+- [AppScreenshots](https://appscreenshots.net/) - browser-based app store screenshot generator for iOS and Android: device mockups, custom captions and PNG export at the exact store sizes
 
 ## 🛠️ Production Tools (Gradients, Shadows, Converters, GenAI)
 
