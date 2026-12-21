@@ -33,6 +33,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [UIZZE](https://uizze.com) - Browse 800,000+ real web and iOS screens, flows, and UI elements to replace generic interface defaults with product-specific design decisions.
 - [Kombai Gallery](https://kombai.com/gallery/web/) - a free, growing library of web and mobile UI inspiration for designers and design engineers to explore, adapt, and remix into real products
 - [Pixlpin](https://pixlpin.com) - free, curated library of real app screens, user flows and design inspiration
+- [Lookjar](https://lookjar.com) - gallery of real screens from well-known products, each copyable as a prompt for Claude or Codex, as React or HTML, or as Figma layers. Free to browse
 - [The UI Index](https://theuiindex.com/) - free library of real website screens and flows from 1,400 live sites, on desktop and mobile, filterable by screen type, sector, typeface and colour
 - [Refto Explore](https://refto.one/explore) - free, hand-curated gallery of real websites with full-page screenshots, version history, page sections and a DESIGN.md file for each site
 - [Land-book](https://land-book.com/) - hand-picked website design inspiration
