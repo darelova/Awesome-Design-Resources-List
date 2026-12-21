@@ -256,6 +256,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Mokker](https://mokker.ai/) - AI background for product photos
 - 🤖 [Gemini 2.5 Flash Image (Nano Banana)](https://aistudio.google.com/models/nano-banana) - unlock multimodal creativity for the next generation of visual apps
 - 🤖 [Logo Diffusion](https://logodiffusion.com/) - create custom logos in seconds with Logo Diffusion's AI Logo Maker
+- [Logo Maker: AI Creator](https://play.google.com/store/apps/details?id=com.play3rs.logomaker) - Android app to design logos from icons, fonts and colors, then export them as PNG for brand kits
 - 🤖 [Flair.ai](https://flair.ai/) - AI tool for creating product content, including on-model photography, ad generation, and video creation
 - [ISF](https://editor.isf.video/) - create interactive shaders to use on desktop, mobile, and in the browser
 - [Efecto](https://efecto.app/fx) - free design tool to create ASCII and Dither visual arts
