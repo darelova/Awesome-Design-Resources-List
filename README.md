@@ -198,6 +198,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Icons8](https://icons8.com/illustration-generator) - AI Generator that makes series of illustrations and icons in the same style
 - 🤖 [AI Emojis](https://www.emojis.com/) - turn your ideas into emojis with AI
 - 🤖 [The Thiings Collection](https://www.thiings.co/things) - a collection with 2800+ 3D AI generated emojis
+- 🤖 [Icon Monks](https://www.iconmonks.co/) - free open-source icon family with 6,000+ icons in 6 weights, for Figma, SVG and code, made with AI assistance
 
 ## 🖼️ Images & Backgrounds
 
