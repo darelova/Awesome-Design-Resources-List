@@ -461,6 +461,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Base44](https://base44.com/) - a vibe coding platform that lets you build apps and websites without the need for any coding experience
 - 🤖 [Figma Make](https://www.figma.com/make/) - turn ideas into reality with AI-powered design tools—generate, iterate, and build faster, all in one creative space
 - 🤖 [Kite](https://kite.new/) - a collaborative design tool where AI agents like Claude, Cursor or Codex draw real, editable frames, text and components through an MCP server, with copy to Figma or HTML/React/Tailwind
+- 🤖 [GliaKit Studio](https://www.gliakit.com/) - design every page of a web app from one prompt, then export Next.js code or Figma layers
 
 ## 🕹️ Design Games & Exercises
 
