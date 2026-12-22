@@ -338,6 +338,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Pepsi Global Redesign](https://www.pepsico.com/innovation/design)
 - [Untools](https://untools.co/) - thinking tools and frameworks to help you solve problems, make decisions, and understand systems
 - [Checklist Design](https://www.checklist.design/) - a collection of the best design practices
+- [10 Best B2B Website Design Examples for 2027](https://www.oh-damn.com/blog/best-b2b-website-design-examples/) - article breaking down 10 B2B websites, from homepage to demo form
 
 ## 🔌 Figma plugins & resources
 
