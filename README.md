@@ -221,6 +221,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Neurascapes](https://www.neurascapes.com/) - AI images made for creators. Curated collections with prompts included
 - 🤖 [Hypra](https://hypra.studio/) - next-gen imagery library for creatives and teams
 - [Public Work by Cosmos](https://www.cosmos.so/public-work) - a collection of free imagery, photos, and textures for public use
+- [PNGDEX](https://pngdex.com/) — Transparent PNG library, free for personal and commercial use, with background remover, compressor and converter tools.
 
 ## 📑 Templates (Landing Pages, Presentations, Mockups)
 
