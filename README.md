@@ -441,6 +441,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Subframe](https://www.subframe.com/) - a no-code tool for quickly creating wireframes and website layouts with an intuitive drag-and-drop interface
 - [PeachWeb](https://peachweb.io/) - a simple no-code website builder focused on fast, easy site creation and publishing
 - [Frameplugins](https://frameplugins.com/) - best Framer plugins to supercharge your website
+- [Countdown Timer](https://plandalf.com/tools/countdown-timer) - free countdown timer maker, style it in the browser and paste the code into any website, no account needed
 - 🤖 [Flowmapp](https://www.flowmapp.com/) - a visual platform for planning UX and pitching web design
 - 🤖 [Figr](https://figr.design/) - first AI for deep product thinking to go from research to Interface designs
 - 🤖 [Relume](https://www.relume.ai/) - websites designed and built faster with AI
