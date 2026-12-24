@@ -13,6 +13,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 ## 🌐 Inspiration & Community (Showcases, Portfolios, Galleries)
 
 - [Navbar Gallery](https://www.navbar.gallery/) - find the best navigation bar examples for your design
+- [Already Funded Inspo](https://alreadyfunded.com/inspo) - 3,717 real websites recorded in motion, filterable by industry, style, section and motion
 - [SupaHero](https://www.supahero.io/) - a curated collection of beautiful website hero sections
 - [Footer Design](https://www.footer.design/) - a curated gallery of the top website footer inspiration on earth. Find the footers you need and sort by type and style
 - [CTA.gallery](https://www.cta.gallery/) - curated gallery of Call-to-Actions (CTAs) designed to inspire creativity and maximize conversions
