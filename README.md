@@ -74,6 +74,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Inspora](https://www.inspora.design/) - a curated archive of recent visual design and creative work
 - [BRRRANDING](https://www.brrranding.com/) - Branding inspiration, curated by humans
 - [It's Nice That](https://www.itsnicethat.com/projects-creatives) - daily dose of creative inspiration
+- [Marvlous](https://www.marvlous.com) - real app and website screens with notes: onboarding, paywalls, settings and other flows from 59 iPhone apps, plus websites
 
 ## 💖 Other Collections
 
