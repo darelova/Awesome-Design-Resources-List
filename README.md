@@ -266,6 +266,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Ladybug](https://theladybug.app/) - make wild visual effects in your browser
 - [MiroMiro](https://miromiro.app/) - copy any website's code, CSS & Lottie
 - [FileOnTap HEIC to PNG](https://fileontap.com/heic-to-png/) - free browser-based HEIC to PNG converter, files never uploaded
+- [Pixels to Inches Converter](https://pixels-to-inches-converter.com/) - free calculator that converts pixels to inches or cm at a chosen PPI and a print size back to pixels, with a table for common print formats
 - 🤖 [Bot Avatars](https://libraries.dev/bots) - animated avatars for your AI agents 
 - [Pic2Vector](https://pic2vector.com/) - free PNG/JPG/WebP to layered SVG converter that runs locally in the browser (vtracer + WebAssembly), files never uploaded
 - 🤖 [Midjourney](https://www.midjourney.com/home) - AI image generation
