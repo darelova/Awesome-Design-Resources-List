@@ -152,6 +152,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [SPACE TYPE GENERATOR](https://spacetypegenerator.com/) - an open source tool that allows users to create their own kinetic type experiments
 - [How type influences readability](https://fonts.google.com/knowledge/readability_and_accessibility/how_type_influences_readability) - article
 - [Cursive Generation Font Pairing Assistant](https://cursive-generation.com/font-pairing-assistant) - free script-header and body-font pairing guidance for design projects; paid fonts and workbooks are separate
+- [FontTry](https://fonttry.com/) - a free online tool to preview commercial-use fonts and export transparent PNG title graphics, with no sign-up required and a continuously expanding font library
 
 ## 🖌️ Icons & Illustrations (SVGs, Packs, Tools)
 
