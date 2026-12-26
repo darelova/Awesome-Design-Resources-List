@@ -168,6 +168,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Illustration.lol](https://www.illustration.lol/) - a curated collection of editorial illustrations and images from illustrators around the world  
 - [DiceBear Avatars](https://dicebear.com/) - a free avatar library offering customizable, SVG-based avatar styles
 - [Boring Avatars](https://boringavatars.com/) - an open-source React library that generates custom, SVG-based user avatars
+- [Winkfold](https://winkfold.dev) - open-source animated, interactive SVG avatar library (163 characters across 8 packs) for React, Web Components, and a free URL API
 - [MageCDN](https://magecdn.com/tools/svg-loaders) - free 100+ open source SVG spinners
 
 ### Icon sets
