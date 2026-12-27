@@ -126,6 +126,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Palette Maker](https://palettemaker.com/) - create unique color schemes with AI and see them come to life in real design examples
 - [Storied Colors](https://storiedcolors.com/) - named colors with documented histories
 - [Tailwind CSS Color Generator | UI Colors](https://uicolors.app/generate) - generate, edit, save, and share Tailwind CSS color shades based on a given hex code or HSL color
+- [AgencyX Colour Contrast Checker](https://agencyx.dev/tools/colour-contrast-checker) - check a text and background pair against WCAG AA and AAA, and get the nearest text color that passes AA
 
 ## 🔠 Typography (Fonts, Pairing, Generators)
 
