@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- [ItsPaint](https://github.com/joshlin2201/itspaint) - free, open-source Mac paint app for marking up screenshots with numbered steps, arrows and text, plus on-device background removal
 
 ### Multipurpose AI Chat
 
