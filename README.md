@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- 🤖 [Musepool](https://musepool.art/en) - visual reference library for Mac and Windows: save images, videos and web pages onto boards, find one by describing the picture, and let your AI tools search the library
 
 ### Multipurpose AI Chat
 
