@@ -427,6 +427,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Suno](https://suno.com/home) - building a future where anyone can make great music
 - [movin.design](https://movin.design/) - animated UI components, animated icons and WebGL shaders, plus an easing editor, a slideshow maker and a credited motion design gallery
 - 🤖 [iArt](https://www.iart.ai/) - create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animations, kinetic typography and explainers
+- [Loading](https://loading.onemilliontools.com) - free gallery of loading animations drawn from mathematics, nature and mechanical drawings, with adjustable colours and speed
 
 ## 🔍 Research & Accessibility (UX, Usability, A11y)
 
