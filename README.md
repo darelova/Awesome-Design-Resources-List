@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- [Zumpo Social Post Preview](https://zumpo.io/tools/social-post-preview) - compare caption lengths and estimated text cutoffs across six social layouts before handing off a design
 
 ### Multipurpose AI Chat
 
