@@ -261,6 +261,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Efecto](https://efecto.app/fx) - free design tool to create ASCII and Dither visual arts
 - [Image to ASCII](https://imagetoascii.art/) - convert images to ASCII art locally in the browser, then copy or export the result as text or an image
 - 🤖 [Kittl](https://www.kittl.com/) - AI design platform. Create with top image gen models, pro editing tools, mockups, and curated assets
+- 🤖 [Image-2](https://image-2.org/) - fast browser-native AI image studio for generating visuals, mockups, and artwork with no local setup
 - 🤖 [Bookmarkify](https://www.bookmarkify.io/) - a visual bookmark manager that replaces cluttered browser tabs and forgotten links with a searchable visual library
 - [Tooooools](https://www.tooooools.app/) - free minimalist and lo-fi effects for image and video processing online
 - [Ladybug](https://theladybug.app/) - make wild visual effects in your browser
