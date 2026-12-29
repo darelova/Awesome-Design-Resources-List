@@ -125,6 +125,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [AI colors](https://www.bairesdev.com/tools/ai-colors) - create cool and unique color palettes with an AI-powered color palette generator
 - 🤖 [Palette Maker](https://palettemaker.com/) - create unique color schemes with AI and see them come to life in real design examples
 - [Storied Colors](https://storiedcolors.com/) - named colors with documented histories
+- [Birthday Countdown](https://birthdaycountdown.me/birthday-color) - pick a month and day to get a named hex color and two companion swatches for invitations
 - [Tailwind CSS Color Generator | UI Colors](https://uicolors.app/generate) - generate, edit, save, and share Tailwind CSS color shades based on a given hex code or HSL color
 
 ## 🔠 Typography (Fonts, Pairing, Generators)
