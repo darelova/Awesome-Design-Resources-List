@@ -316,6 +316,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Atlassian Design System](https://atlassian.design/)
 - [Shopify Polaris](https://shopify.dev/docs/api/polaris)
 - [Microsoft Fluent 2](https://fluent2.microsoft.design/)
+- 🤖 [Words for AI prompts](https://stillcuriouscat.com/words/)
 
 ## 📚 Learning (Courses, Articles, Books, Case Studies)
 
