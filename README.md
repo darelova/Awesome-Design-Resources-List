@@ -268,6 +268,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [FileOnTap HEIC to PNG](https://fileontap.com/heic-to-png/) - free browser-based HEIC to PNG converter, files never uploaded
 - 🤖 [Bot Avatars](https://libraries.dev/bots) - animated avatars for your AI agents 
 - [Pic2Vector](https://pic2vector.com/) - free PNG/JPG/WebP to layered SVG converter that runs locally in the browser (vtracer + WebAssembly), files never uploaded
+- [VectorizePNG](https://vectorizepng.com/) - web tool that traces PNG, JPG and WebP images into editable vectors; free previews and 3 SVG downloads a month, paid plans add PDF, EPS and DXF
 - 🤖 [Midjourney](https://www.midjourney.com/home) - AI image generation
 - 🤖 [Stable Diffusion](https://stability.ai/stable-image) - AI image generation
 - 🤖 [Adobe Firefly](https://www.adobe.com/products/firefly.html) - AI image generation
