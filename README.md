@@ -244,6 +244,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 - [TinyPNG](https://tinypng.com/) - the online compressor empowers you to optimize your images easily
 - [BulkPicTools](https://bulkpictools.com) - free browser-based tool to batch compress, resize, convert, crop, and watermark 1,000+ images at once — all processed locally with no account required
+- [APEXER Free Preflight Tools](https://apexerai.com/en/free-tools) - 7 free browser-based utilities that run locally with no login or server upload for white-background inspection, batch white-padding ZIP export, long detail-page slicing, PNG edge & sRGB checks, XMP/ICC/EXIF reading, aspect-ratio crop previews, and 9:16 video safe zones
 - [Pacdora](https://www.pacdora.com/) - an online packaging design tool that integrates editing, 3D preview, rendering
 - [Content Core](https://contentcore.xyz/) - render unlimited images and videos in your browser on any compatible device
 - 🤖 [Vizcom](https://www.vizcom.com/) - a new way to design for the real world
