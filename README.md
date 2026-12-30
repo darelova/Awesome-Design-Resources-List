@@ -158,6 +158,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [coolshapes](https://coolshap.es/) - 100+ abstract shapes with cool grainy gradient
 - [MapSVG](https://mapsvg.com/maps) - download a free SVG map of any country in the world, free for commercial use
 - [Open Doodles](https://www.opendoodles.com/) - a library of sketchy illustrations of people free for personal and commercial use
+- [Open Peeps](https://www.openpeeps.com/) - a hand-drawn library of people you build from mix-and-match parts, free for personal and commercial use
 - [SVG Doodles](https://svgdoodles.com/) - a free collection of different editable SVGs to spice up your online and offline designs
 - [unDraw](https://undraw.co/illustrations) - free open-source SVG illustrations
 - [DrawKit](https://www.drawkit.com/) - hand-drawn 2D & 3D illustrations, icons and animations
