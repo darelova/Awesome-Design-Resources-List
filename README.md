@@ -408,6 +408,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [AI Goodies](https://aigoodies.beehiiv.com/) - newsletter on AI, UX, design resources, and trends
 - [abdz](https://abduzeedo.com/) - a collective of individual writers sharing articles about design, photography, and UX, as well as tutorials for Photoshop and other tools  
 - [Accessibility Weekly](https://a11yweekly.com/) - a weekly dose of web accessibility to help you bring it into your everyday work. Delivered to your inbox each Monday, curated by David A. Kennedy
+- [See the Forest](https://perrinyong.com/en/) - an interactive star-map digital garden with essays on interface design, agent-first software systems, and visual product research
 
 ## 🎬 Animations, 3D and Sound
 
