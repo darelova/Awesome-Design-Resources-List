@@ -433,6 +433,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - [Best Practices for Cognitive Accessibility in Web Design](https://www.a11y-collective.com/blog/cognitive-accessibility/) - article
 - [Microsoft Inclusive Design](https://inclusive.microsoft.design/) - methodology, born out of digital environments, that enables and draws on the full range of human diversity
 - [Nielsen Norman Group Articles & Videos](https://www.nngroup.com/articles/) - provides research-based insights on user experience, interaction design, and usability
+- 🤖 [claude-code-ux](https://github.com/magestican/claude-code-ux) - free, open-source Claude Code plugin with UX rules and a tool that measures how much of a page's first phone screen is content, header, decoration or empty space
 
 ## 📐 Wireframing, No-Code & AI Web Tools
 
