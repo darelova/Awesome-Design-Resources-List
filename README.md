@@ -244,6 +244,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 - [TinyPNG](https://tinypng.com/) - the online compressor empowers you to optimize your images easily
 - [BulkPicTools](https://bulkpictools.com) - free browser-based tool to batch compress, resize, convert, crop, and watermark 1,000+ images at once — all processed locally with no account required
+- [PicForge Social Media Image Sizes](https://getpicforge.com/social-media-image-sizes/?utm_source=github) - 24 placements labeled official vs consensus; export up to 12 cropped sizes locally in the browser, no sign-up.
 - [Pacdora](https://www.pacdora.com/) - an online packaging design tool that integrates editing, 3D preview, rendering
 - [Content Core](https://contentcore.xyz/) - render unlimited images and videos in your browser on any compatible device
 - 🤖 [Vizcom](https://www.vizcom.com/) - a new way to design for the real world
