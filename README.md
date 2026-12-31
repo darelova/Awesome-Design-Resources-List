@@ -274,6 +274,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Runway ML](https://runway.com/) - a platform to create AI-generated images and videos
 - [Shader Gradient](https://www.shadergradient.co/) - create beautiful, moving gradients (available on Figma, Framer, and as React component)
 - [Linger](https://withlinger.com/) - native Mac app for organizing design references with source links, notes, local search, and project canvases.
+- [Warmr Safe Zone Checker](https://warmr.pt-pro.ch/en/safe-zone-checker) - free browser tool that shows which parts of a vertical video Instagram Reels, TikTok and YouTube Shorts cover, with a transparent PNG overlay to download, files never uploaded
 
 ### Multipurpose AI Chat
 
