@@ -285,8 +285,8 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 
 ### ✨ AI Built Products
 
-- 🤖 [DESIGN.md](https://www.designmd.co/) - drop a DESIGN.md into your prompt and your AI generates UI that already looks right. Real hex values, actual font names, component patte
-- 🤖 [Mint Modeler](https://mint.gg/) - generate and revise static 3D models (GLB) from text or reference images, plus a free no-login CC0 3D model library and browser GLB viewerrns for 150+ brands
+- 🤖 [DESIGN.md](https://www.designmd.co/) - drop a DESIGN.md into your prompt and your AI generates UI that already looks right. Real hex values, actual font names, component patterns for 150+ brands
+- 🤖 [Mint Modeler](https://mint.gg/) - generate and revise static 3D models (GLB) from text or reference images, plus a free no-login CC0 3D model library and browser GLB viewer
 
 ## 🧩 Design Systems & Frameworks
 
