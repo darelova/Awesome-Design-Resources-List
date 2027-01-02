@@ -198,6 +198,7 @@ You can chat about the Awesome List in our [Discord channel here](https://discor
 - 🤖 [Icons8](https://icons8.com/illustration-generator) - AI Generator that makes series of illustrations and icons in the same style
 - 🤖 [AI Emojis](https://www.emojis.com/) - turn your ideas into emojis with AI
 - 🤖 [The Thiings Collection](https://www.thiings.co/things) - a collection with 2800+ 3D AI generated emojis
+- [WOBverse](https://wobverse.com/en/) - Free browser photo editor and animator with on-device cutout, retouch, 59 color styles, LUTs and MP4/WebM/GIF/APNG export; no sign-up.
 
 ## 🖼️ Images & Backgrounds
 
